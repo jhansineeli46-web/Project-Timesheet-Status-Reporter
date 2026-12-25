@@ -1,0 +1,241 @@
+entry_id,employee,project,task,date,hours,budget_hours
+TS_0001,EMP_001,Mobile App Development,Completed deployment activities,2026-12-20,14,250
+TS_0002,EMP_005,Data Analytics,Completed deployment activities,2026-12-18,24,150
+TS_0003,EMP_019,Mobile App Development,Attended project planning meeting,2026-12-18,2,250
+TS_0004,EMP_007,Mobile App Development,Performed database optimization,2026-12-22,11,250
+TS_0005,EMP_018,Website Development,Performed database optimization,2026-12-23,10,200
+TS_0006,EMP_008,CRM Integration,Reviewed code and resolved issues,2026-12-22,6,160
+TS_0007,EMP_006,Website Development,Completed deployment activities,2026-12-21,7,200
+TS_0008,EMP_005,Cloud Migration,Performed database optimization,2026-12-24,7,220
+TS_0009,EMP_003,Mobile App Development,Attended project planning meeting,2026-12-18,7,250
+TS_0010,EMP_020,E-Commerce Platform,Conducted software testing,2026-12-24,2,300
+TS_0011,EMP_018,Cybersecurity,Fixed application bugs,2026-12-21,3,190
+TS_0012,EMP_020,Cloud Migration,Prepared weekly progress report,2026-12-24,7,220
+TS_0013,EMP_003,Data Analytics,Developed user interface components,2026-12-23,5,150
+TS_0014,EMP_003,Cloud Migration,Updated application design,2026-12-19,3,220
+TS_0015,EMP_009,CRM Integration,Reviewed code and resolved issues,2026-12-23,7,160
+TS_0016,EMP_012,AI Chatbot,Updated project documentation,2026-12-19,6,180
+TS_0017,EMP_020,Mobile App Development,Worked on performance improvements,2026-12-19,10,250
+TS_0018,EMP_006,Data Analytics,Reviewed code and resolved issues,2026-12-21,6,150
+TS_0019,EMP_011,Data Analytics,Updated application design,2026-12-24,2,150
+TS_0020,EMP_002,Data Analytics,Analyzed project requirements,2026-12-20,8,150
+TS_0021,EMP_003,Cloud Migration,Performed database optimization,2026-12-22,7,220
+TS_0022,EMP_016,Data Analytics,Attended project planning meeting,2026-12-23,9,150
+TS_0023,EMP_009,AI Chatbot,Completed backend API development,2026-12-19,10,180
+TS_0024,EMP_019,Cloud Migration,Attended project planning meeting,2026-12-22,8,220
+TS_0025,EMP_008,E-Commerce Platform,Completed backend API development,2026-12-22,9,300
+TS_0026,EMP_002,Mobile App Development,Updated application design,2026-12-18,4,250
+TS_0027,EMP_014,AI Chatbot,Performed integration testing,2026-12-18,8,180
+TS_0028,EMP_020,CRM Integration,Reviewed code and resolved issues,2026-12-22,6,160
+TS_0029,EMP_004,Website Development,Worked on performance improvements,2026-12-22,6,200
+TS_0030,EMP_004,E-Commerce Platform,Conducted software testing,2026-12-21,4,300
+TS_0031,EMP_001,Cybersecurity,Completed deployment activities,2026-12-23,6,190
+TS_0032,EMP_017,AI Chatbot,Prepared weekly progress report,2026-12-18,6,180
+TS_0033,EMP_005,Data Analytics,Updated project documentation,2026-12-24,4,150
+TS_0034,EMP_020,Website Development,Updated project documentation,2026-12-21,2,200
+TS_0035,EMP_012,Mobile App Development,Prepared weekly progress report,2026-12-24,6,250
+TS_0036,EMP_002,Data Analytics,Performed database optimization,2026-12-22,14,150
+TS_0037,EMP_016,Mobile App Development,Updated application design,2026-12-18,10,250
+TS_0038,EMP_005,AI Chatbot,Worked on performance improvements,2026-12-21,10,180
+TS_0039,EMP_009,AI Chatbot,Implemented new features,2026-12-24,11,180
+TS_0040,EMP_007,CRM Integration,Prepared weekly progress report,2026-12-22,5,160
+TS_0041,EMP_013,Cloud Migration,Worked on performance improvements,2026-12-23,7,220
+TS_0042,EMP_017,Cybersecurity,Reviewed code and resolved issues,2026-12-18,5,190
+TS_0043,EMP_003,Data Analytics,Updated project documentation,2026-12-18,11,150
+TS_0044,EMP_019,Data Analytics,Performed database optimization,2026-12-18,3,150
+TS_0045,EMP_008,Website Development,Fixed application bugs,2026-12-18,7,200
+TS_0046,EMP_017,Mobile App Development,Performed database optimization,2026-12-20,9,250
+TS_0047,EMP_018,Data Analytics,Completed backend API development,2026-12-23,11,150
+TS_0048,EMP_008,Cybersecurity,Analyzed project requirements,2026-12-21,8,190
+TS_0049,EMP_004,Data Analytics,Fixed application bugs,2026-12-23,8,150
+TS_0050,EMP_014,E-Commerce Platform,Attended project planning meeting,2026-12-21,2,300
+TS_0051,EMP_002,Mobile App Development,Attended project planning meeting,2026-12-23,7,250
+TS_0052,EMP_008,Mobile App Development,Performed database optimization,2026-12-19,10,250
+TS_0053,EMP_005,Cybersecurity,Attended project planning meeting,2026-12-19,6,190
+TS_0054,EMP_008,Cybersecurity,Updated application design,2026-12-18,9,190
+TS_0055,EMP_002,Mobile App Development,Worked on performance improvements,2026-12-22,2,250
+TS_0056,EMP_008,Mobile App Development,Completed backend API development,2026-12-21,9,250
+TS_0057,EMP_007,Cybersecurity,Updated application design,2026-12-21,2,190
+TS_0058,EMP_013,AI Chatbot,Developed user interface components,2026-12-21,6,180
+TS_0059,EMP_010,Cybersecurity,Attended project planning meeting,2026-12-23,10,190
+TS_0060,EMP_005,Cybersecurity,Performed database optimization,2026-12-20,5,190
+TS_0061,EMP_019,Website Development,Completed deployment activities,2026-12-22,2,200
+TS_0062,EMP_002,E-Commerce Platform,Developed user interface components,2026-12-22,9,300
+TS_0063,EMP_002,AI Chatbot,Implemented new features,2026-12-18,4,180
+TS_0064,EMP_020,Mobile App Development,Fixed application bugs,2026-12-23,5,250
+TS_0065,EMP_004,CRM Integration,Prepared weekly progress report,2026-12-22,5,160
+TS_0066,EMP_020,Website Development,Fixed application bugs,2026-12-21,11,200
+TS_0067,EMP_009,E-Commerce Platform,Performed database optimization,2026-12-23,7,300
+TS_0068,EMP_009,Data Analytics,Attended project planning meeting,2026-12-19,6,150
+TS_0069,EMP_011,Cybersecurity,Prepared weekly progress report,2026-12-24,3,190
+TS_0070,EMP_015,Website Development,Performed integration testing,2026-12-22,3,200
+TS_0071,EMP_018,Mobile App Development,Performed database optimization,2026-12-22,14,250
+TS_0072,EMP_012,AI Chatbot,Prepared weekly progress report,2026-12-18,5,180
+TS_0073,EMP_010,E-Commerce Platform,Completed backend API development,2026-12-21,10,300
+TS_0074,EMP_020,Cloud Migration,Analyzed project requirements,2026-12-23,10,220
+TS_0075,EMP_018,Website Development,Conducted software testing,2026-12-23,3,200
+TS_0076,EMP_009,AI Chatbot,Fixed application bugs,2026-12-18,10,180
+TS_0077,EMP_009,AI Chatbot,Conducted software testing,2026-12-22,5,180
+TS_0078,EMP_007,E-Commerce Platform,Worked on performance improvements,2026-12-23,6,300
+TS_0079,EMP_009,Cybersecurity,Prepared weekly progress report,2026-12-24,2,190
+TS_0080,EMP_014,Mobile App Development,Updated application design,2026-12-20,2,250
+TS_0081,EMP_011,Website Development,Analyzed project requirements,2026-12-19,6,200
+TS_0082,EMP_015,AI Chatbot,Implemented new features,2026-12-23,8,180
+TS_0083,EMP_004,Website Development,Fixed application bugs,2026-12-23,4,200
+TS_0084,EMP_012,Website Development,Performed integration testing,2026-12-22,4,200
+TS_0085,EMP_005,CRM Integration,Developed user interface components,2026-12-20,7,160
+TS_0086,EMP_012,Website Development,Performed database optimization,2026-12-23,5,200
+TS_0087,EMP_012,Mobile App Development,Analyzed project requirements,2026-12-22,8,250
+TS_0088,EMP_008,AI Chatbot,Updated application design,2026-12-19,4,180
+TS_0089,EMP_001,CRM Integration,Completed backend API development,2026-12-23,7,160
+TS_0090,EMP_008,CRM Integration,Conducted software testing,2026-12-19,3,160
+TS_0091,EMP_002,CRM Integration,Updated application design,2026-12-21,5,160
+TS_0092,EMP_015,Data Analytics,Updated project documentation,2026-12-20,5,150
+TS_0093,EMP_001,Data Analytics,Worked on performance improvements,2026-12-19,8,150
+TS_0094,EMP_009,E-Commerce Platform,Updated application design,2026-12-18,6,300
+TS_0095,EMP_017,E-Commerce Platform,Attended project planning meeting,2026-12-23,10,300
+TS_0096,EMP_001,E-Commerce Platform,Fixed application bugs,2026-12-20,4,300
+TS_0097,EMP_002,Cloud Migration,Fixed application bugs,2026-12-22,8,220
+TS_0098,EMP_011,E-Commerce Platform,Attended project planning meeting,2026-12-22,10,300
+TS_0099,EMP_013,Mobile App Development,Prepared weekly progress report,2026-12-22,5,250
+TS_0100,EMP_002,Cloud Migration,Completed deployment activities,2026-12-21,2,220
+TS_0101,EMP_012,Data Analytics,Attended project planning meeting,2026-12-18,7,150
+TS_0102,EMP_004,E-Commerce Platform,Completed deployment activities,2026-12-20,10,300
+TS_0103,EMP_014,Cloud Migration,Updated project documentation,2026-12-21,6,220
+TS_0104,EMP_007,AI Chatbot,Attended project planning meeting,2026-12-23,8,180
+TS_0105,EMP_020,AI Chatbot,Performed integration testing,2026-12-20,8,180
+TS_0106,EMP_010,Website Development,Conducted software testing,2026-12-19,14,200
+TS_0107,EMP_015,E-Commerce Platform,Reviewed code and resolved issues,2026-12-21,5,300
+TS_0108,EMP_006,Cybersecurity,Worked on performance improvements,2026-12-18,6,190
+TS_0109,EMP_003,E-Commerce Platform,Updated application design,2026-12-24,5,300
+TS_0110,EMP_008,Cloud Migration,Analyzed project requirements,2026-12-19,4,220
+TS_0111,EMP_002,Website Development,Performed database optimization,2026-12-21,11,200
+TS_0112,EMP_015,Mobile App Development,Attended project planning meeting,2026-12-23,11,250
+TS_0113,EMP_013,Data Analytics,Reviewed code and resolved issues,2026-12-21,5,150
+TS_0114,EMP_001,AI Chatbot,Prepared weekly progress report,2026-12-24,3,180
+TS_0115,EMP_008,CRM Integration,Completed backend API development,2026-12-24,10,160
+TS_0116,EMP_002,Cybersecurity,Implemented new features,2026-12-19,3,190
+TS_0117,EMP_005,Cybersecurity,Analyzed project requirements,2026-12-21,10,190
+TS_0118,EMP_015,E-Commerce Platform,Performed integration testing,2026-12-24,10,300
+TS_0119,EMP_018,CRM Integration,Reviewed code and resolved issues,2026-12-19,9,160
+TS_0120,EMP_009,Cybersecurity,Analyzed project requirements,2026-12-19,6,190
+TS_0121,EMP_008,Cybersecurity,Conducted software testing,2026-12-21,3,190
+TS_0122,EMP_008,Cloud Migration,Conducted software testing,2026-12-20,7,220
+TS_0123,EMP_005,Mobile App Development,Completed backend API development,2026-12-19,8,250
+TS_0124,EMP_007,AI Chatbot,Fixed application bugs,2026-12-21,8,180
+TS_0125,EMP_018,E-Commerce Platform,Reviewed code and resolved issues,2026-12-21,2,300
+TS_0126,EMP_014,Data Analytics,Attended project planning meeting,2026-12-24,11,150
+TS_0127,EMP_019,Website Development,Attended project planning meeting,2026-12-21,2,200
+TS_0128,EMP_010,E-Commerce Platform,Analyzed project requirements,2026-12-21,8,300
+TS_0129,EMP_016,Data Analytics,Performed database optimization,2026-12-20,8,150
+TS_0130,EMP_001,Cybersecurity,Attended project planning meeting,2026-12-20,8,190
+TS_0131,EMP_015,AI Chatbot,Prepared weekly progress report,2026-12-19,11,180
+TS_0132,EMP_013,Website Development,Performed integration testing,2026-12-22,2,200
+TS_0133,EMP_014,Mobile App Development,Completed backend API development,2026-12-24,9,250
+TS_0134,EMP_002,AI Chatbot,Conducted software testing,2026-12-21,7,180
+TS_0135,EMP_015,Data Analytics,Updated project documentation,2026-12-20,8,150
+TS_0136,EMP_014,Cloud Migration,Conducted software testing,2026-12-24,3,220
+TS_0137,EMP_001,Cybersecurity,Completed deployment activities,2026-12-22,2,190
+TS_0138,EMP_008,E-Commerce Platform,Worked on performance improvements,2026-12-18,2,300
+TS_0139,EMP_008,Website Development,Performed database optimization,2026-12-24,2,200
+TS_0140,EMP_008,AI Chatbot,Completed backend API development,2026-12-21,3,180
+TS_0141,EMP_015,Data Analytics,Completed deployment activities,2026-12-20,14,150
+TS_0142,EMP_020,AI Chatbot,Performed integration testing,2026-12-23,3,180
+TS_0143,EMP_010,AI Chatbot,Fixed application bugs,2026-12-22,2,180
+TS_0144,EMP_019,Cloud Migration,Worked on performance improvements,2026-12-21,8,220
+TS_0145,EMP_003,Data Analytics,Performed integration testing,2026-12-23,5,150
+TS_0146,EMP_010,Mobile App Development,Updated application design,2026-12-23,11,250
+TS_0147,EMP_019,Mobile App Development,Analyzed project requirements,2026-12-18,7,250
+TS_0148,EMP_012,CRM Integration,Fixed application bugs,2026-12-22,7,160
+TS_0149,EMP_014,Website Development,Updated application design,2026-12-21,3,200
+TS_0150,EMP_012,CRM Integration,Worked on performance improvements,2026-12-24,9,160
+TS_0151,EMP_014,AI Chatbot,Completed backend API development,2026-12-23,10,180
+TS_0152,EMP_020,Cloud Migration,Analyzed project requirements,2026-12-22,9,220
+TS_0153,EMP_014,Cybersecurity,Updated application design,2026-12-23,11,190
+TS_0154,EMP_011,Cloud Migration,Updated application design,2026-12-19,3,220
+TS_0155,EMP_015,Cloud Migration,Performed database optimization,2026-12-24,9,220
+TS_0156,EMP_011,CRM Integration,Developed user interface components,2026-12-21,7,160
+TS_0157,EMP_016,AI Chatbot,Performed database optimization,2026-12-20,6,180
+TS_0158,EMP_009,E-Commerce Platform,Prepared weekly progress report,2026-12-22,6,300
+TS_0159,EMP_017,Website Development,Performed database optimization,2026-12-18,5,200
+TS_0160,EMP_016,CRM Integration,Implemented new features,2026-12-24,5,160
+TS_0161,EMP_016,Cybersecurity,Reviewed code and resolved issues,2026-12-24,2,190
+TS_0162,EMP_010,Mobile App Development,Performed database optimization,2026-12-21,5,250
+TS_0163,EMP_019,Cloud Migration,Updated project documentation,2026-12-21,10,220
+TS_0164,EMP_014,E-Commerce Platform,Completed deployment activities,2026-12-22,7,300
+TS_0165,EMP_015,E-Commerce Platform,Conducted software testing,2026-12-20,6,300
+TS_0166,EMP_004,Data Analytics,Completed deployment activities,2026-12-19,7,150
+TS_0167,EMP_018,Mobile App Development,Analyzed project requirements,2026-12-23,4,250
+TS_0168,EMP_007,Data Analytics,Completed deployment activities,2026-12-21,6,150
+TS_0169,EMP_004,Cloud Migration,Updated application design,2026-12-19,6,220
+TS_0170,EMP_012,Data Analytics,Completed backend API development,2026-12-20,2,150
+TS_0171,EMP_009,AI Chatbot,Developed user interface components,2026-12-18,10,180
+TS_0172,EMP_005,Cloud Migration,Worked on performance improvements,2026-12-24,9,220
+TS_0173,EMP_001,Mobile App Development,Performed integration testing,2026-12-20,9,250
+TS_0174,EMP_015,Cybersecurity,Updated project documentation,2026-12-19,2,190
+TS_0175,EMP_016,Cloud Migration,Fixed application bugs,2026-12-24,3,220
+TS_0176,EMP_016,CRM Integration,Fixed application bugs,2026-12-22,14,160
+TS_0177,EMP_005,AI Chatbot,Analyzed project requirements,2026-12-22,6,180
+TS_0178,EMP_008,Mobile App Development,Fixed application bugs,2026-12-22,8,250
+TS_0179,EMP_017,Data Analytics,Attended project planning meeting,2026-12-21,9,150
+TS_0180,EMP_019,Cloud Migration,Attended project planning meeting,2026-12-20,11,220
+TS_0181,EMP_020,Website Development,Completed deployment activities,2026-12-18,5,200
+TS_0182,EMP_009,Data Analytics,Worked on performance improvements,2026-12-18,4,150
+TS_0183,EMP_006,Data Analytics,Implemented new features,2026-12-18,4,150
+TS_0184,EMP_014,Website Development,Reviewed code and resolved issues,2026-12-23,11,200
+TS_0185,EMP_010,Cybersecurity,Developed user interface components,2026-12-19,6,190
+TS_0186,EMP_015,Cloud Migration,Fixed application bugs,2026-12-23,5,220
+TS_0187,EMP_019,Cloud Migration,Worked on performance improvements,2026-12-24,5,220
+TS_0188,EMP_004,CRM Integration,Implemented new features,2026-12-19,4,160
+TS_0189,EMP_005,Cloud Migration,Fixed application bugs,2026-12-18,4,220
+TS_0190,EMP_020,Cloud Migration,Completed deployment activities,2026-12-24,11,220
+TS_0191,EMP_015,Cloud Migration,Fixed application bugs,2026-12-21,6,220
+TS_0192,EMP_009,CRM Integration,Implemented new features,2026-12-22,9,160
+TS_0193,EMP_003,Cybersecurity,Performed integration testing,2026-12-18,8,190
+TS_0194,EMP_020,E-Commerce Platform,Conducted software testing,2026-12-18,3,300
+TS_0195,EMP_019,Data Analytics,Performed integration testing,2026-12-18,6,150
+TS_0196,EMP_006,Website Development,Reviewed code and resolved issues,2026-12-22,9,200
+TS_0197,EMP_006,Cloud Migration,Performed integration testing,2026-12-21,9,220
+TS_0198,EMP_016,Mobile App Development,Updated project documentation,2026-12-21,7,250
+TS_0199,EMP_004,E-Commerce Platform,Updated application design,2026-12-19,7,300
+TS_0200,EMP_016,CRM Integration,Conducted software testing,2026-12-23,8,160
+TS_0201,EMP_015,Website Development,Fixed application bugs,2026-12-20,6,200
+TS_0202,EMP_004,E-Commerce Platform,Analyzed project requirements,2026-12-21,10,300
+TS_0203,EMP_018,Website Development,Reviewed code and resolved issues,2026-12-21,2,200
+TS_0204,EMP_017,Data Analytics,Updated project documentation,2026-12-22,9,150
+TS_0205,EMP_002,Cybersecurity,Performed database optimization,2026-12-20,10,190
+TS_0206,EMP_010,AI Chatbot,Reviewed code and resolved issues,2026-12-23,9,180
+TS_0207,EMP_001,Mobile App Development,Worked on performance improvements,2026-12-22,5,250
+TS_0208,EMP_010,AI Chatbot,Implemented new features,2026-12-18,10,180
+TS_0209,EMP_003,CRM Integration,Performed database optimization,2026-12-24,3,160
+TS_0210,EMP_004,Cybersecurity,Worked on performance improvements,2026-12-24,4,190
+TS_0211,EMP_010,Cybersecurity,Implemented new features,2026-12-23,14,190
+TS_0212,EMP_016,CRM Integration,Reviewed code and resolved issues,2026-12-19,9,160
+TS_0213,EMP_013,AI Chatbot,Performed database optimization,2026-12-22,10,180
+TS_0214,EMP_003,AI Chatbot,Conducted software testing,2026-12-24,8,180
+TS_0215,EMP_017,E-Commerce Platform,Conducted software testing,2026-12-24,2,300
+TS_0216,EMP_010,Cloud Migration,Updated application design,2026-12-22,11,220
+TS_0217,EMP_005,Cybersecurity,Reviewed code and resolved issues,2026-12-22,9,190
+TS_0218,EMP_011,E-Commerce Platform,Implemented new features,2026-12-24,10,300
+TS_0219,EMP_015,CRM Integration,Prepared weekly progress report,2026-12-20,5,160
+TS_0220,EMP_019,Data Analytics,Attended project planning meeting,2026-12-19,8,150
+TS_0221,EMP_011,Website Development,Completed deployment activities,2026-12-21,8,200
+TS_0222,EMP_005,CRM Integration,Reviewed code and resolved issues,2026-12-18,4,160
+TS_0223,EMP_004,E-Commerce Platform,Updated application design,2026-12-24,9,300
+TS_0224,EMP_017,Mobile App Development,Prepared weekly progress report,2026-12-21,2,250
+TS_0225,EMP_014,AI Chatbot,Updated application design,2026-12-23,4,180
+TS_0226,EMP_016,Mobile App Development,Analyzed project requirements,2026-12-20,7,250
+TS_0227,EMP_003,CRM Integration,Updated application design,2026-12-20,10,160
+TS_0228,EMP_011,CRM Integration,Worked on performance improvements,2026-12-23,9,160
+TS_0229,EMP_020,Website Development,Fixed application bugs,2026-12-19,6,200
+TS_0230,EMP_003,Data Analytics,Attended project planning meeting,2026-12-18,3,150
+TS_0231,EMP_006,Cybersecurity,Completed deployment activities,2026-12-20,2,190
+TS_0232,EMP_011,Website Development,Analyzed project requirements,2026-12-18,6,200
+TS_0233,EMP_012,E-Commerce Platform,Attended project planning meeting,2026-12-19,5,300
+TS_0234,EMP_019,CRM Integration,Worked on performance improvements,2026-12-24,4,160
+TS_0235,EMP_006,AI Chatbot,Fixed application bugs,2026-12-22,8,180
+TS_0236,EMP_016,Data Analytics,Prepared weekly progress report,2026-12-22,4,150
+TS_0237,EMP_015,Data Analytics,Worked on performance improvements,2026-12-20,9,150
+TS_0238,EMP_001,Cloud Migration,Prepared weekly progress report,2026-12-24,9,220
+TS_0239,EMP_018,Cloud Migration,Completed backend API development,2026-12-18,9,220
+TS_0240,EMP_019,E-Commerce Platform,Conducted software testing,2026-12-23,8,300
